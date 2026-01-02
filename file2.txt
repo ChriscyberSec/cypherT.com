@@ -1,0 +1,2 @@
+This time, I'm updating text into file2 as another learning and hands-on basically for creating branches and merging them with ease of work. By the way.. forgive any typo on these files bcos they're just for learning and practicing purposes only
+     Thank you for paying attention and learing with me!
